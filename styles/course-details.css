@@ -1,0 +1,240 @@
+body.course-detail-page {
+    background: linear-gradient(135deg, #f7fff8 0%, #f4fbf4 100%);
+}
+
+.detail-hero {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    align-items: flex-start;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(11px);
+    border: 1px solid rgba(0, 144, 0, 0.1);
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.06);
+    margin-top: 90px;
+}
+
+.detail-content {
+    flex: 1;
+}
+
+.detail-card {
+    width: min(100%, 380px);
+    border-radius: 26px;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(0, 144, 0, 0.1);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.05);
+}
+
+.video-placeholder {
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #1d4d1d, #009000);
+    color: #fff;
+    font-size: 3rem;
+}
+
+.detail-card-body {
+    padding: 20px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.price-label {
+    color: #5e675e;
+    font-size: 1.1rem;
+}
+
+.course-price {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #009000;
+}
+
+.btn-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.btn-row button {
+    flex: 1;
+    min-width: 120px;
+}
+
+.detail-block {
+    margin-top: 20px;
+}
+
+.detail-block h2,
+.section-heading-row h2 {
+    margin-bottom: 10px;
+}
+
+.detail-list {
+    padding-left: 20px;
+    color: #5e675e;
+    line-height: 1.8;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.learning-item {
+    background: #f4fbf4;
+    border: 1px solid rgba(0, 144, 0, 0.12);
+    border-radius: 16px;
+    padding: 12px;
+    color: #284528;
+    font-weight: 700;
+}
+
+.curriculum-section,
+.reviews-section {
+    margin-top: 24px;
+    background: rgba(255, 255, 255, 0.86);
+    border-radius: 24px;
+    padding: 24px;
+    border: 1px solid rgba(0, 144, 0, 0.1);
+}
+
+.accordion-item {
+    border: 1px solid #e8efe8;
+    border-radius: 16px;
+    margin-top: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.accordion-toggle {
+    width: 100%;
+    background: transparent;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 18px;
+    font: inherit;
+    font-weight: 800;
+    color: #111;
+    cursor: pointer;
+}
+
+.accordion-content {
+    display: none;
+    padding: 0 18px 18px;
+    color: #5e675e;
+}
+
+.accordion-item.open .accordion-content {
+    display: block;
+}
+
+.accordion-item.open .accordion-toggle i {
+    transform: rotate(180deg);
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.review-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 20px;
+    border: 1px solid rgba(0, 144, 0, 0.1);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.05);
+}
+
+.reviewer {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 12px;
+    color: #5e675e;
+}
+
+.detail-features {
+    display: grid;
+    gap: 10px;
+}
+
+.feature-pill {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-radius: 14px;
+    background: #f7fcf7;
+    color: #4a544a;
+}
+
+.detail-note {
+    color: #5e675e;
+    line-height: 1.8;
+}
+
+.detail-empty {
+    padding: 24px;
+    border-radius: 24px;
+    background: #fff;
+    border: 1px dashed rgba(0, 144, 0, 0.16);
+    color: #5e675e;
+}
+
+@media (max-width: 1024px) {
+    .detail-hero {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .detail-card {
+        width: 100%;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .detail-hero {
+        padding: 20px;
+        margin-top: 84px;
+    }
+
+    .learning-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-row {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .detail-hero {
+        padding: 16px;
+    }
+
+    .price-row,
+    .feature-pill {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+}

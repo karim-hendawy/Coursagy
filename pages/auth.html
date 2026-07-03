@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="icon" type="img" href="../assets/image/Logo_Coursagy.png" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/auth.css" />
+    <title>Coursagy | Authentication</title>
+</head>
+
+<body class="auth-page">
+    <main class="auth-shell">
+        <section class="auth-visual">
+            <div class="auth-visual-glow"></div>
+            <div class="auth-visual-top">
+                <div class="auth-logo-chip"><i class="fa-solid fa-graduation-cap"></i> Coursagy</div>
+                <div class="auth-stat-pill">Trusted by learners</div>
+            </div>
+            <div class="auth-badge">Study with purpose</div>
+            <h1>Build momentum with lessons that feel clear, practical, and motivating.</h1>
+            <p>
+                Discover fresh knowledge, stay consistent, and turn your learning goals into real progress.
+            </p>
+            <div class="auth-points">
+                <div class="auth-point-card"><i class="fa-solid fa-check"></i> Guided learning paths</div>
+                <div class="auth-point-card"><i class="fa-solid fa-check"></i> Practical skill building</div>
+                <div class="auth-point-card"><i class="fa-solid fa-check"></i> Simple progress tracking</div>
+            </div>
+        </section>
+
+        <section class="auth-panel">
+            <a href="../index.html" class="auth-back-link" aria-label="Go back to home page">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Back</span>
+            </a>
+            <p class="auth-panel-intro">Welcome back to your learning space</p>
+            <div class="auth-toggle" role="tablist" aria-label="Authentication mode">
+                <button class="auth-toggle-btn active" type="button" data-auth-mode="sign-in">Sign In</button>
+                <button class="auth-toggle-btn" type="button" data-auth-mode="sign-up">Create Account</button>
+            </div>
+
+            <form class="auth-form" id="authForm" novalidate>
+                <div class="form-group extra-field" id="nameGroup">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" data-field="name" />
+                    <span class="field-feedback" data-error-for="name"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required
+                        data-field="email" />
+                    <span class="field-feedback" data-error-for="email"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input id="password" name="password" type="password" placeholder="At least 8 characters" required
+                        data-field="password" />
+                    <span class="field-feedback" data-error-for="password"></span>
+                </div>
+
+                <div class="form-group extra-field" id="confirmGroup">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Confirm password"
+                        data-field="confirmPassword" />
+                    <span class="field-feedback" data-error-for="confirmPassword"></span>
+                </div>
+
+                <button class="auth-submit" type="submit">Continue</button>
+                <p class="auth-message" id="authMessage" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <script type="module" src="../script/auth.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="icon" type="img" href="../assets/image/Logo_Coursagy.png" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/courses.css" />
+    <title>Coursagy | Courses</title>
+</head>
+
+<body class="courses-page">
+    <header>
+        <div class="leftSection">
+            <a href="../index.html">
+                <img src="../assets/image/logo.png" alt="Coursagy logo" />
+                <p>Coursagy</p>
+            </a>
+        </div>
+        <div class="midSection">
+            <a href="../index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+        <div class="rightSection">
+            <a href="auth.html">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+        </div>
+        <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="mobile-nav" aria-hidden="true">
+            <a href="../index.html">Home</a>
+            <a href="courses.html" class="active-link">Courses</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="auth.html" class="mobile-login-btn">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-hero">
+            <div>
+                <span class="section-label">Discover your next skill</span>
+                <h1 class="page-title">Browse a curated library of modern courses</h1>
+                <p class="page-subtitle">
+                    Build your expertise with practical lessons, hands-on projects, and expert-led guidance in one
+                    place.
+                </p>
+            </div>
+            <button class="filter-toggle" id="filterToggle" type="button">
+                Filters <i class="fa-solid fa-sliders"></i>
+            </button>
+        </section>
+
+        <div class="courses-layout">
+            <aside class="filters-panel" id="filtersPanel">
+                <div class="panel-heading">
+                    <h2>Filters</h2>
+                    <button type="button" class="ghost-button" id="closeFilters">Close</button>
+                </div>
+
+                <div class="filter-group open">
+                    <button class="group-toggle" type="button">
+                        <span>Categories</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="filter-options">
+                        <label class="filter-option"><input type="checkbox" checked /> Development</label>
+                        <label class="filter-option"><input type="checkbox" /> Design</label>
+                        <label class="filter-option"><input type="checkbox" checked /> Business</label>
+                        <label class="filter-option"><input type="checkbox" /> Marketing</label>
+                    </div>
+                </div>
+
+                <div class="filter-group open">
+                    <button class="group-toggle" type="button">
+                        <span>Difficulty</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="filter-options">
+                        <label class="filter-option"><input type="checkbox" checked /> Beginner</label>
+                        <label class="filter-option"><input type="checkbox" /> Intermediate</label>
+                        <label class="filter-option"><input type="checkbox" /> Advanced</label>
+                    </div>
+                </div>
+
+                <div class="filter-group open">
+                    <button class="group-toggle" type="button">
+                        <span>Price</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="filter-options">
+                        <div class="price-toggle" role="group" aria-label="Price filter">
+                            <button class="price-chip active" type="button">All</button>
+                            <button class="price-chip" type="button">Free</button>
+                            <button class="price-chip" type="button">Paid</button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <div class="filter-backdrop" id="filterBackdrop"></div>
+
+            <section class="catalog-section">
+                <div class="toolbar">
+                    <div class="search-field">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search courses" />
+                    </div>
+                    <div class="toolbar-actions">
+                        <label class="sort-label" for="sortBy">Sort by</label>
+                        <select id="sortBy" class="sort-select">
+                            <option>Latest</option>
+                            <option>Most Popular</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="course-grid">
+                    <article class="course-card">
+                        <div class="course-thumb">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="course-meta">
+                            <span>Development</span>
+                            <span><i class="fa-solid fa-star"></i> 4.9</span>
+                        </div>
+                        <h3>Full-Stack Web Development</h3>
+                        <p class="course-instructor">By Ahmed Nabil</p>
+                        <div class="course-footer">
+                            <span class="course-price">$89</span>
+                            <button class="enroll-btn" type="button">Enroll</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-thumb alt">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <div class="course-meta">
+                            <span>AI</span>
+                            <span><i class="fa-solid fa-star"></i> 4.8</span>
+                        </div>
+                        <h3>AI Essentials for Creators</h3>
+                        <p class="course-instructor">By Lina Samir</p>
+                        <div class="course-footer">
+                            <span class="course-price">Free</span>
+                            <button class="enroll-btn" type="button">Enroll</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-thumb">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                        <div class="course-meta">
+                            <span>Design</span>
+                            <span><i class="fa-solid fa-star"></i> 4.7</span>
+                        </div>
+                        <h3>UI/UX Masterclass</h3>
+                        <p class="course-instructor">By Sarah Hassan</p>
+                        <div class="course-footer">
+                            <span class="course-price">$69</span>
+                            <button class="enroll-btn" type="button">Enroll</button>
+                        </div>
+                    </article>
+
+                    <article class="course-card">
+                        <div class="course-thumb alt">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="course-meta">
+                            <span>Marketing</span>
+                            <span><i class="fa-solid fa-star"></i> 5.0</span>
+                        </div>
+                        <h3>Growth Marketing Blueprint</h3>
+                        <p class="course-instructor">By Omar Khaled</p>
+                        <div class="course-footer">
+                            <span class="course-price">$79</span>
+                            <button class="enroll-btn" type="button">Enroll</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="../script/script.js"></script>
+    <script type="module" src="../script/filter.js"></script>
+</body>
+
+</html>

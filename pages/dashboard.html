@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="icon" type="img" href="../assets/image/Logo_Coursagy.png" />
+    <link rel="stylesheet" href="../styles/base.css" />
+    <link rel="stylesheet" href="../styles/dashboard.css" />
+    <title>Coursagy | Dashboard</title>
+</head>
+
+<body class="dashboard-page">
+    <script>
+        (function () {
+            const storedUser = localStorage.getItem('coursagyUser');
+            if (!storedUser) {
+                window.location.href = 'auth.html';
+                return;
+            }
+
+            try {
+                const parsedUser = JSON.parse(storedUser);
+                if (parsedUser.isLoggedIn !== true) {
+                    window.location.href = 'auth.html';
+                }
+            } catch (error) {
+                window.location.href = 'auth.html';
+            }
+        })();
+    </script>
+    <header>
+        <div class="leftSection">
+            <a href="../index.html">
+                <img src="../assets/image/logo.png" alt="Coursagy logo" />
+                <p>Coursagy</p>
+            </a>
+        </div>
+        <div class="midSection">
+            <a href="../index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="dashboard.html">Dashboard</a>
+        </div>
+        <div class="rightSection">
+            <a href="auth.html">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+        </div>
+        <button type="button" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="mobile-nav" aria-hidden="true">
+            <a href="../index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="dashboard.html" class="active-link">Dashboard</a>
+            <a href="auth.html" class="mobile-login-btn">Login <i class="fa-solid fa-arrow-right-to-bracket"></i></a>
+        </nav>
+    </header>
+
+    <main class="dashboard-shell">
+        <aside class="dashboard-sidebar">
+            <div class="brand-pill">Student Hub</div>
+            <nav class="dashboard-nav" aria-label="Dashboard navigation">
+                <button class="active" type="button" data-view="overview">Overview</button>
+                <button type="button" data-view="my-courses">My Courses</button>
+                <button type="button" data-view="profile">Profile</button>
+                <button type="button" data-view="settings">Settings</button>
+            </nav>
+        </aside>
+
+        <section class="dashboard-main">
+            <button type="button" class="back-button" id="dashboardBackBtn" aria-label="Go back">
+                <i class="fa-solid fa-arrow-left"></i> Back
+            </button>
+            <div id="dashboardContent"></div>
+        </section>
+    </main>
+
+    <script src="../script/script.js"></script>
+</body>
+
+</html>
