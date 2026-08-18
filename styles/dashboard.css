@@ -293,6 +293,8 @@ body.dashboard-page {
 @media (min-width: 1024px) {
     .lesson-player {
         min-height: 720px;
+        width: 800px;
+
     }
 
     .player-frame {
