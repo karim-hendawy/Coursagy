@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="icon" type="img" href="assets/image/Logo_Coursagy.png">
     <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/style.css">
@@ -73,6 +74,37 @@
 
                     <div class="coulTwo">
                         <img src="assets/image/studying book illustration for free 1.svg" alt="">
+
+                        <!-- Mobile: sketch-style stats (hand-drawn frame + counter) -->
+                        <div class="statsContainer statsContainer--hero stats-inline-mobile" aria-hidden="true">
+                            <div class="statItem">
+                                <div class="statInner">
+                                    <svg class="sketch" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
+                                        <path d="M8 18 C40 2 180 2 212 18 C212 72 8 72 8 18 Z" />
+                                    </svg>
+                                    <span class="statNumber" data-target="10000" data-decimals="0" data-prefix="+" data-shorten="true">0</span>
+                                    <span class="statLabel">Students</span>
+                                </div>
+                            </div>
+                            <div class="statItem">
+                                <div class="statInner">
+                                    <svg class="sketch" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
+                                        <path d="M8 18 C40 2 180 2 212 18 C212 72 8 72 8 18 Z" />
+                                    </svg>
+                                    <span class="statNumber" data-target="500" data-decimals="0" data-prefix="+">0</span>
+                                    <span class="statLabel">Courses</span>
+                                </div>
+                            </div>
+                            <div class="statItem">
+                                <div class="statInner">
+                                    <svg class="sketch" viewBox="0 0 220 90" preserveAspectRatio="none" aria-hidden="true">
+                                        <path d="M8 18 C40 2 180 2 212 18 C212 72 8 72 8 18 Z" />
+                                    </svg>
+                                    <span class="statNumber" data-target="4.9" data-decimals="1">0.0</span>
+                                    <span class="statLabel">Rating</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -286,6 +318,7 @@
     </footer>
 
     <script src="script/script.js"></script>
+    <script src="script/stat-counter.js"></script>
 </body>
 
 </html>
